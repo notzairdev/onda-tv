@@ -18,4 +18,4 @@ La numeración VeTV conserva los canales adicionales de ONDA. Si la app ofrece u
 
 Cada entrada enlaza directamente a la señal del canal. Su disponibilidad depende del origen y de la región. El televisor puede reproducirlas con el decodificador ONDA y la computadora apagados.
 
-Señales del catálogo público de [iptv-org](https://github.com/iptv-org/iptv). Los nombres y logotipos identifican a sus respectivos canales. [Fuentes de los logotipos](logos/FUENTES.md).
+La selección parte del catálogo público de [iptv-org](https://github.com/iptv-org/iptv) y añade una retransmisión de la señal nacional de Azteca Uno (113). Los nombres y logotipos identifican a sus respectivos canales. [Fuentes de los logotipos](logos/FUENTES.md).
