@@ -114,8 +114,6 @@ http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-chno="424" tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/multipremier-mx.png" group-title="Películas",MultiPremier
 http://168.196.127.137:6001/play/a08n/index.m3u8
-#EXTINF:-1 tvg-chno="426" tvg-id="EuropaEuropa.ar@SD" tvg-name="Europa Europa" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/europaeuropa-ar.png" group-title="Películas",Europa Europa
-https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 #EXTINF:-1 tvg-chno="427" tvg-id="FilmArts.ar@Panregional" tvg-name="Film&Arts" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/filmarts-ar.png" group-title="Películas",Film&Arts
 http://45.228.234.9:8000/play/a06g/index.m3u8
 #EXTINF:-1 tvg-chno="450" tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbo2latinamerica-us.png" group-title="Películas",HBO 2
