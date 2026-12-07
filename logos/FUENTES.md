@@ -78,3 +78,10 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | TUDN | [ i.imgur.com ](<https://i.imgur.com/oT5CAvd.png>) |
 | Universal TV | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Universal_TV_logo.svg>) |
 | Warner Channel | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Warner_Channel_2026.svg>) |
+| TNT Series | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png>) |
+| Animal Planet | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png>) |
+| AMC | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png>) |
+| HBO Signature | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png>) |
+| HBO Pop | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png>) |
+| HBO Xtreme | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png>) |
+| FOX | [thumb.wikimedia.org](<https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail>) |

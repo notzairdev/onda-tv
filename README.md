@@ -1,6 +1,6 @@
 # ONDA TV
 
-Lista M3U de 76 canales para reproductores IPTV. VeTV y SKY comparten las señales y los logotipos. Cada lista está ordenada por su numeración.
+Lista M3U de 82 canales para reproductores IPTV. VeTV y SKY comparten las señales y los logotipos. Cada lista está ordenada por su numeración.
 
 ## Cargar en la TV
 
