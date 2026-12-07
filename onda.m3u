@@ -46,8 +46,8 @@ http://38.134.250.110:8000/play/a00x/index.m3u8
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-chno="213" tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/axnlatinamerica-us.png" group-title="Entretenimiento",AXN
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
-#EXTINF:-1 tvg-chno="214" tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
-http://138.121.15.230:9002/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-chno="214" tvg-id="TlnovelasMexico.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
+http://186.33.3.130:5000/play/TLNovelas/index.m3u8
 #EXTINF:-1 tvg-chno="218" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-name="Discovery Home & Health" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoveryhomehealthlatinamerica-mx.png" group-title="Entretenimiento",Discovery Home & Health
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-chno="220" tvg-id="MariaVision.mx@SD" tvg-name="María Visión" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mariavision-mx.png" group-title="Documentales",María Visión
