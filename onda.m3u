@@ -84,7 +84,7 @@ http://45.166.93.156:9999/play/a0f3/index.m3u8
 http://38.134.250.110:8000/play/a003/index.m3u8
 #EXTINF:-1 tvg-chno="304" tvg-id="NickJrLatinAmerica.us@Panregional" tvg-name="Nick Jr." tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickjrlatinamerica-us.png" group-title="Infantiles",Nick Jr.
 https://cdnbarinas.tvzamora.com/nickjr/index.m3u8
-#EXTINF:-1 tvg-chno="307" tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickelodeonlatinamerica-us.png" group-title="Infantiles",Nickelodeon
+#EXTINF:-1 tvg-chno="307" tvg-id="NickelodeonLatinAmerica.us@North" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickelodeonlatinamerica-us.png" group-title="Infantiles",Nickelodeon
 http://190.93.224.42/NICK/index.m3u8
 #EXTINF:-1 tvg-chno="315" tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cartoonnetworklatinamerica-us.png" group-title="Infantiles",Cartoon Network
 http://45.167.1.138:8000/play/a00w
