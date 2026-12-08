@@ -154,10 +154,10 @@ http://168.228.44.241:9997/play/a06p/index.m3u8
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-chno="535" tvg-id="FOXElSalvador.sv@HD" tvg-name="FOX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/553-f82e6a1cdbb4.png" group-title="Deportes",FOX
 http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-chno="572" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium Chile" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntsports-premium-cl.png" group-title="Deportes",TNT Sports Premium Chile
+http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-chno="626" tvg-id="CNNenEspanol.us@SD" tvg-name="CNN en Español" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cnnenespanol-us.png" group-title="Noticias",CNN en Español
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="635" tvg-id="NTN24.co@SD" tvg-name="NTN24" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/ntn24-co.png" group-title="Noticias",NTN24
-http://181.78.12.119:16123/play/ch80/index.m3u8
 #EXTINF:-1 tvg-chno="639" tvg-id="JusticiaTV.mx@SD" tvg-name="Canal Judicial" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/justiciatv-mx.png" group-title="Noticias",Canal Judicial
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 #EXTINF:-1 tvg-chno="701" tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mtvlatinamerica-us.png" group-title="Música",MTV

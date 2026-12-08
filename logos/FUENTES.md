@@ -85,3 +85,4 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | HBO Pop | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png>) |
 | HBO Xtreme | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png>) |
 | FOX | [thumb.wikimedia.org](<https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail>) |
+| TNT Sports Premium Chile | [Wikimedia Commons](<https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png>) |
