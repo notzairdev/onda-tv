@@ -86,3 +86,12 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | HBO Xtreme | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png>) |
 | FOX | [thumb.wikimedia.org](<https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail>) |
 | TNT Sports Premium Chile | [Wikimedia Commons](<https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png>) |
+| Sony Channel | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png>) |
+| AMC Series | [amc-series.s3.amazonaws.com](<https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png>) |
+| Discovery Science | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png>) |
+| Discovery Turbo | [i.imgur.com](<https://i.imgur.com/1pQPxu3.png>) |
+| Sony Movies | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png>) |
+| ESPN 3 | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png>) |
+| ESPN 4 | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png>) |
+| ESPN 5 | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png>) |
+| ESPN 6 | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png>) |
