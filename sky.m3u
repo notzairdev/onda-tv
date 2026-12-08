@@ -44,8 +44,8 @@ http://38.134.250.110:8000/play/a00n/index.m3u8
 http://190.93.224.42/AYE/index.m3u8
 #EXTINF:-1 tvg-chno="213" tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/axnlatinamerica-us.png" group-title="Entretenimiento",AXN
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
-#EXTINF:-1 tvg-chno="214" tvg-id="TelemundoInternacional.us@CentralAmerica" tvg-name="Telemundo Internacional" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telemundointernacional-us.png" group-title="Entretenimiento",Telemundo Internacional
-http://190.60.46.156:8089/TELEMUNDO/index.m3u8
+#EXTINF:-1 tvg-chno="214" tvg-id="TelemundoInternacional.us@Mexico" tvg-name="Telemundo Internacional" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telemundointernacional-us.png" group-title="Entretenimiento",Telemundo Internacional
+http://201.216.147.90:8729/play/a0c7
 #EXTINF:-1 tvg-chno="218" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-name="Discovery Home & Health" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoveryhomehealthlatinamerica-mx.png" group-title="Entretenimiento",Discovery Home & Health
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-chno="220" tvg-id="TlnovelasMexico.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
