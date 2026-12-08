@@ -51,7 +51,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-chno="220" tvg-id="TlnovelasMexico.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
 http://186.33.3.130:5000/play/TLNovelas/index.m3u8
 #EXTINF:-1 tvg-chno="221" tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/221-a0d750e56b93.png" group-title="Entretenimiento",TNT Series
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
+http://190.61.42.218:9000/play/a022/index.m3u8
 #EXTINF:-1 tvg-chno="222" tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/history2latinamerica-us.png" group-title="Entretenimiento",History 2
 https://cdnbarinas.tvzamora.com/history2/index.m3u8
 #EXTINF:-1 tvg-chno="223" tvg-id="ElGourmet.ar@South" tvg-name="El Gourmet" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elgourmet-ar.png" group-title="Entretenimiento",El Gourmet
