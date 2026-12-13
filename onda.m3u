@@ -29,9 +29,9 @@ https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
 #EXTINF:-1 tvg-chno="165" tvg-id="CanaldelCongreso451.mx@SD" tvg-name="Canal del Congreso" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canaldelcongreso451-mx.png" group-title="Abiertos",Canal del Congreso
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 #EXTINF:-1 tvg-chno="201" tvg-id="TLCLatinAmerica.us@Panregional" tvg-name="TLC" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlclatinamerica-us.png" group-title="Entretenimiento",TLC
-http://38.134.250.110:8000/play/a00n/index.m3u8
+https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-chno="202" tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="Star Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/starchannellatinamerica-us.png" group-title="Entretenimiento",Star Channel
-http://38.250.174.39:8199/play/a03k/index.m3u8
+https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 #EXTINF:-1 tvg-chno="204" tvg-id="SonyChannelAndes.us@HD" tvg-name="Sony Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonychannelandes-us.png" group-title="Entretenimiento",Sony Channel
 https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-chno="205" tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/fxlatinamerica-us.png" group-title="Entretenimiento",FX
