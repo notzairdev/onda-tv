@@ -48,8 +48,8 @@ http://38.134.250.110:8000/play/a00x/index.m3u8
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-chno="213" tvg-id="AXNLatinAmerica.us@CentralAmerica" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/axnlatinamerica-us.png" group-title="Entretenimiento",AXN
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
-#EXTINF:-1 tvg-chno="214" tvg-id="TlnovelasMexico.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
-http://186.33.3.130:5000/play/TLNovelas/index.m3u8
+#EXTINF:-1 tvg-chno="214" tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-chno="218" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South" tvg-name="Discovery Home & Health" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoveryhomehealthlatinamerica-mx.png" group-title="Entretenimiento",Discovery Home & Health
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-chno="220" tvg-id="MariaVision.mx@SD" tvg-name="María Visión" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mariavision-mx.png" group-title="Documentales",María Visión
@@ -71,7 +71,7 @@ https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
 #EXTINF:-1 tvg-chno="251" tvg-id="UniversalTVLatinAmerica.us@Colombia" tvg-name="Universal TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/universaltvlatinamerica-us.png" group-title="Entretenimiento",Universal TV
 http://38.134.250.110:8000/play/a006/index.m3u8
 #EXTINF:-1 tvg-chno="252" tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/252-7052c5e36ce3.png" group-title="Documentales",Animal Planet
-https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 tvg-chno="253" tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/historylatinamerica-us.png" group-title="Documentales",History
 http://190.93.224.42/HISTORY/index.m3u8
 #EXTINF:-1 tvg-chno="254" tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-name="Investigation Discovery" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/investigationdiscoverylatinamerica-us.png" group-title="Entretenimiento",Investigation Discovery
@@ -95,7 +95,8 @@ https://cdnbarinas.tvzamora.com/nickjr/index.m3u8
 #EXTINF:-1 tvg-chno="307" tvg-id="NickelodeonLatinAmerica.us@North" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickelodeonlatinamerica-us.png" group-title="Infantiles",Nickelodeon
 http://190.93.224.42/NICK/index.m3u8
 #EXTINF:-1 tvg-chno="315" tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cartoonnetworklatinamerica-us.png" group-title="Infantiles",Cartoon Network
-http://45.167.1.138:8000/play/a00w
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-chno="323" tvg-id="CartoonitoLatinAmerica.us@SD" tvg-name="Cartoonito" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cartoonitolatinamerica-us.png" group-title="Infantiles",Cartoonito
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
@@ -112,7 +113,7 @@ https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-chno="402" tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-name="De Película" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/depeliculalatinamerica-mx.png" group-title="Películas",De Película
 https://cdnbarinas.tvzamora.com/depelicula/index.m3u8
 #EXTINF:-1 tvg-chno="404" tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/golden-mx.png" group-title="Películas",Golden
-http://181.224.200.5:2277/play/a0do/index.m3u8
+https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 #EXTINF:-1 tvg-chno="405" tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenedge-mx.png" group-title="Películas",Golden Edge
 http://181.224.200.5:2277/play/a0bd/index.m3u8
 #EXTINF:-1 tvg-chno="415" tvg-id="TNTLatinAmerica.us@Center" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntlatinamerica-us.png" group-title="Películas",TNT
