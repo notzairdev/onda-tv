@@ -101,7 +101,7 @@ https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
 #EXTINF:-1 tvg-chno="324" tvg-id="BabyTV.uk@LatinAmerica" tvg-name="BabyTV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/babytv-uk.png" group-title="Infantiles",BabyTV
-http://181.78.12.119:16123/play/ch01/index.m3u8
+https://cdnbarinas.tvzamora.com/babytv/tracks-v1a3/mono.m3u8
 #EXTINF:-1 tvg-chno="327" tvg-id="SemillitasTV.us@SD" tvg-name="Semillitas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/semillitastv-us.png" group-title="Infantiles",Semillitas
 http://168.196.127.137:6001/play/a04y/index.m3u8
 #EXTINF:-1 tvg-chno="331" tvg-id="DisneyJrLatinAmerica.ar@North" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/disneyjrlatinamerica-ar.png" group-title="Infantiles",Disney Junior
@@ -186,7 +186,7 @@ https://cdnbarinas.tvzamora.com/mtv/index.m3u8
 #EXTINF:-1 tvg-chno="704" tvg-id="TeleHit.mx@SD" tvg-name="Telehit" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telehit-mx.png" group-title="Música",Telehit
 http://186.148.196.100:8000/play/a01s
 #EXTINF:-1 tvg-chno="705" tvg-id="Bandamax.mx@SD" tvg-name="Bandamax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/bandamax-mx.png" group-title="Música",Bandamax
-http://181.78.106.127:5000/play/ca064/index.m3u8
+https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-chno="712" tvg-id="StingrayiConcerts.ca@HD" tvg-name="Stingray Concerts" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/stingrayiconcerts-ca.png" group-title="Música",Stingray Concerts
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 #EXTINF:-1 tvg-chno="899" tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinemaxlatinamerica-us.png" group-title="Películas",Cinemax
