@@ -31,7 +31,7 @@ https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 #EXTINF:-1 tvg-chno="202" tvg-id="SonyChannelAndes.us@HD" tvg-name="Sony Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonychannelandes-us.png" group-title="Entretenimiento",Sony Channel
 https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-chno="205" tvg-id="WarnerChannel.us@Panregional" tvg-name="Warner Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/warnerchannel-us.png" group-title="Entretenimiento",Warner Channel
-http://181.78.197.59:8000/play/a07s/index.m3u8
+https://cdnbarinas.tvzamora.com/warner/tracks-v1a2/mono.m3u8
 #EXTINF:-1 tvg-chno="206" tvg-id="ELatinAmerica.us@Colombia" tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elatinamerica-us.png" group-title="Entretenimiento",E!
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-chno="207" tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/fxlatinamerica-us.png" group-title="Entretenimiento",FX
@@ -59,7 +59,7 @@ https://cdnbarinas.tvzamora.com/history2/index.m3u8
 #EXTINF:-1 tvg-chno="223" tvg-id="ElGourmet.ar@South" tvg-name="El Gourmet" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elgourmet-ar.png" group-title="Entretenimiento",El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-chno="228" tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/distritocomedia-mx.png" group-title="Entretenimiento",Distrito Comedia
-http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 #EXTINF:-1 tvg-chno="230" tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/comedycentrallatinamerica-us.png" group-title="Entretenimiento",Comedy Central
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-chno="235" tvg-id="MultimediosMonterrey.mx@SD" tvg-name="Multimedios" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/multimediosmonterrey-mx.png" group-title="Entretenimiento",Multimedios
