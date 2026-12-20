@@ -36,8 +36,8 @@ https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-chno="205" tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/fxlatinamerica-us.png" group-title="Entretenimiento",FX
 https://cdnbarinas.tvzamora.com/fx/index.m3u8
-#EXTINF:-1 tvg-chno="207" tvg-id="WarnerChannel.us@Panregional" tvg-name="Warner Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/warnerchannel-us.png" group-title="Entretenimiento",Warner Channel
-https://cdnbarinas.tvzamora.com/warner/tracks-v1a2/mono.m3u8
+#EXTINF:-1 tvg-chno="207" tvg-id="WarnerChannel.us@South" tvg-name="Warner Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/warnerchannel-us.png" group-title="Entretenimiento",Warner Channel
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 #EXTINF:-1 tvg-chno="208" tvg-id="DiscoveryChannelLatinAmerica.us@Chile" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoverychannellatinamerica-us.png" group-title="Documentales",Discovery Channel
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 #EXTINF:-1 tvg-chno="210" tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nationalgeographiclatinamerica-us.png" group-title="Documentales",National Geographic
