@@ -1,6 +1,6 @@
 # BLUE TV · SKY HD
 
-Lista de 90 canales con numeración de cuatro cifras basada en [SKY HD Black de México (2018)](https://tarifas.ift.org.mx/ift_visor/assets/ratefiles/1536951657396paquete-skyhdblack.pdf). El número identifica la posición en la guía. La resolución depende de la señal disponible.
+Lista de 91 canales con numeración de cuatro cifras basada en [SKY HD Black de México (2018)](https://tarifas.ift.org.mx/ift_visor/assets/ratefiles/1536951657396paquete-skyhdblack.pdf). El número identifica la posición en la guía. La resolución depende de la señal disponible.
 
 Los canales que SKY HD ofrecía en SD llevan cuatro cifras en BLUE TV. Por ejemplo, Golden 412 pasa a 1412 y CNN en Español 629 pasa a 1629. Las posiciones sin equivalencia o con otro canal en el registro son adaptaciones de BLUE TV.
 

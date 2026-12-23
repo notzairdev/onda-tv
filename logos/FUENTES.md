@@ -12,6 +12,7 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | BabyFirst | [ i.imgur.com ](<https://i.imgur.com/WxLHBwu.png>) |
 | BabyTV | [ i.imgur.com ](<https://i.imgur.com/4BDJ5FT.png>) |
 | Bandamax | [ i.imgur.com ](<https://i.imgur.com/4DfnOTA.png>) |
+| BitMe | [ i.imgur.com ](<https://i.imgur.com/79hrcx8.png>) |
 | Canal 22 | [ i.imgur.com ](<https://i.imgur.com/6qiYvhe.png>) |
 | Canal 5 | [ i.imgur.com ](<https://i.imgur.com/cBC2Jre.png>) |
 | Canal del Congreso | [ i.imgur.com ](<https://i.imgur.com/xAC6gQO.png>) |
