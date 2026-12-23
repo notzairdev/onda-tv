@@ -1,184 +1,184 @@
 #EXTM3U
-#PLAYLIST:ONDA VeTV
-#EXTINF:-1 tvg-chno="102" tvg-id="LasEstrellas.mx@SD" tvg-name="Las Estrellas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/lasestrellas-mx.png" group-title="Abiertos",Las Estrellas
-https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
-#EXTINF:-1 tvg-chno="105" tvg-id="Canal5.mx@XETTDT" tvg-name="Canal 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canal5-mx.png" group-title="Abiertos",Canal 5
-http://45.5.118.152:8000/play/a03i/index.m3u8
-#EXTINF:-1 tvg-chno="107" tvg-id="Azteca7.mx@SD" tvg-name="Azteca 7" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/azteca7-mx.png" group-title="Abiertos",Azteca 7
-http://187.245.231.226:8000/play/a0uz/index.m3u8
-#EXTINF:-1 tvg-chno="111" tvg-id="CanalOnce.mx@HD" tvg-name="Canal Once" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canalonce-mx.png" group-title="Abiertos",Canal Once
-https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
-#EXTINF:-1 tvg-chno="113" tvg-id="AztecaUno.mx@SD" tvg-name="Azteca Uno" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aztecauno-mx.png" group-title="Abiertos",Azteca Uno
+#PLAYLIST:BLUE TV SKY HD
+#EXTINF:-1 tvg-chno="1101" tvg-id="AztecaUno.mx@SD" tvg-name="Azteca Uno" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aztecauno-mx.png" group-title="Abiertos",Azteca Uno
 http://45.5.117.57:8200/play/a052/index.m3u8
-#EXTINF:-1 tvg-chno="114" tvg-id="AztecaUno.mx@Plus1" tvg-name="Azteca Uno -1 h" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aztecauno-mx.png" group-title="Abiertos",Azteca Uno -1 h
-https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 tvg-chno="120" tvg-id="MilenioTelevision.mx@SD" tvg-name="Milenio Televisión" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mileniotelevision-mx.png" group-title="Noticias",Milenio Televisión
-https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
-#EXTINF:-1 tvg-chno="121" tvg-id="TeleFormula.mx@SD" tvg-name="TeleFórmula" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/teleformula-mx.png" group-title="Abiertos",TeleFórmula
-https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-#EXTINF:-1 tvg-chno="122" tvg-id="Canal22Nacional.mx@SD" tvg-name="Canal 22" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canal22nacional-mx.png" group-title="Abiertos",Canal 22
-https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8
-#EXTINF:-1 tvg-chno="128" tvg-id="ImagenTV.mx@SD" tvg-name="Imagen TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/imagentv-mx.png" group-title="Abiertos",Imagen TV
+#EXTINF:-1 tvg-chno="1102" tvg-id="LasEstrellas.mx@SD" tvg-name="Las Estrellas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/lasestrellas-mx.png" group-title="Abiertos",Las Estrellas
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+#EXTINF:-1 tvg-chno="1103" tvg-id="ImagenTV.mx@SD" tvg-name="Imagen TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/imagentv-mx.png" group-title="Abiertos",Imagen TV
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
-#EXTINF:-1 tvg-chno="140" tvg-id="ADNNoticias.mx@SD" tvg-name="ADN Noticias" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/adnnoticias-mx.png" group-title="Abiertos",ADN Noticias
+#EXTINF:-1 tvg-chno="1105" tvg-id="Canal5.mx@XETTDT" tvg-name="Canal 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canal5-mx.png" group-title="Abiertos",Canal 5
+http://45.5.118.152:8000/play/a03i/index.m3u8
+#EXTINF:-1 tvg-chno="1107" tvg-id="Azteca7.mx@SD" tvg-name="Azteca 7" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/azteca7-mx.png" group-title="Abiertos",Azteca 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+#EXTINF:-1 tvg-chno="1111" tvg-id="CanalOnce.mx@HD" tvg-name="Canal Once" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canalonce-mx.png" group-title="Abiertos",Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+#EXTINF:-1 tvg-chno="1122" tvg-id="Canal22Nacional.mx@SD" tvg-name="Canal 22" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canal22nacional-mx.png" group-title="Abiertos",Canal 22
+https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8
+#EXTINF:-1 tvg-chno="1140" tvg-id="ADNNoticias.mx@SD" tvg-name="ADN Noticias" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/adnnoticias-mx.png" group-title="Abiertos",ADN Noticias
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
-#EXTINF:-1 tvg-chno="143" tvg-id="JusticiaTV.mx@SD" tvg-name="Plural TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/justiciatv-mx.png" group-title="Abiertos",Plural TV
+#EXTINF:-1 tvg-chno="1143" tvg-id="JusticiaTV.mx@SD" tvg-name="Plural TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/justiciatv-mx.png" group-title="Abiertos",Plural TV
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
-#EXTINF:-1 tvg-chno="148" tvg-id="MexiquenseTV.mx@SD" tvg-name="Mexiquense TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mexiquensetv-mx.png" group-title="Abiertos",Mexiquense TV
-https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
-#EXTINF:-1 tvg-chno="165" tvg-id="CanaldelCongreso451.mx@SD" tvg-name="Canal del Congreso" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canaldelcongreso451-mx.png" group-title="Abiertos",Canal del Congreso
+#EXTINF:-1 tvg-chno="1145" tvg-id="CanaldelCongreso451.mx@SD" tvg-name="Canal del Congreso" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canaldelcongreso451-mx.png" group-title="Abiertos",Canal del Congreso
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
-#EXTINF:-1 tvg-chno="201" tvg-id="TLCLatinAmerica.us@Panregional" tvg-name="TLC" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlclatinamerica-us.png" group-title="Entretenimiento",TLC
-https://streaming.onnethn.com/TLC/playlist.m3u8
-#EXTINF:-1 tvg-chno="202" tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="Star Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/starchannellatinamerica-us.png" group-title="Entretenimiento",Star Channel
-http://45.186.106.207:8000/play/a01x/index.m3u8
-#EXTINF:-1 tvg-chno="204" tvg-id="SonyChannelAndes.us@SD" tvg-name="Sony Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonychannelandes-us.png" group-title="Entretenimiento",Sony Channel
-http://45.186.106.207:8000/play/a01z/index.m3u8
-#EXTINF:-1 tvg-chno="205" tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/fxlatinamerica-us.png" group-title="Entretenimiento",FX
-http://45.186.106.207:8000/play/a080/index.m3u8
-#EXTINF:-1 tvg-chno="207" tvg-id="WarnerChannel.us@Colombia" tvg-name="Warner Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/warnerchannel-us.png" group-title="Entretenimiento",Warner Channel
-http://38.224.22.255:8000/play/a07b/index.m3u8
-#EXTINF:-1 tvg-chno="208" tvg-id="DiscoveryChannelLatinAmerica.us@Chile" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoverychannellatinamerica-us.png" group-title="Documentales",Discovery Channel
-http://45.235.37.226/discoveryhd/index.m3u8
-#EXTINF:-1 tvg-chno="210" tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nationalgeographiclatinamerica-us.png" group-title="Documentales",National Geographic
-http://190.93.224.42/NAT-GEO/index.m3u8
-#EXTINF:-1 tvg-chno="211" tvg-id="ELatinAmerica.us@Andes" tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elatinamerica-us.png" group-title="Entretenimiento",E!
-https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
-#EXTINF:-1 tvg-chno="212" tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/distritocomedia-mx.png" group-title="Entretenimiento",Distrito Comedia
-http://181.78.8.199:8000/play/a0g8/index.m3u8
-#EXTINF:-1 tvg-chno="213" tvg-id="AXNLatinAmerica.us@Andes" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/axnlatinamerica-us.png" group-title="Entretenimiento",AXN
-http://190.121.140.222:8081/AXN/index.m3u8
-#EXTINF:-1 tvg-chno="214" tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
+#EXTINF:-1 tvg-chno="1154" tvg-id="MexiquenseTV.mx@SD" tvg-name="Mexiquense TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mexiquensetv-mx.png" group-title="Abiertos",Mexiquense TV
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
+#EXTINF:-1 tvg-chno="1156" tvg-id="MilenioTelevision.mx@SD" tvg-name="Milenio Televisión" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mileniotelevision-mx.png" group-title="Noticias",Milenio Televisión
+https://jmp2.uk/plu-652e922db4b047000825f975.m3u8
+#EXTINF:-1 tvg-chno="1157" tvg-id="TeleFormula.mx@SD" tvg-name="TeleFórmula" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/teleformula-mx.png" group-title="Abiertos",TeleFórmula
+https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
+#EXTINF:-1 tvg-chno="1158" tvg-id="AztecaUno.mx@Plus1" tvg-name="Azteca Uno -1 h" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aztecauno-mx.png" group-title="Abiertos",Azteca Uno -1 h
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+#EXTINF:-1 tvg-chno="1209" tvg-id="TlnovelasLatinAmerica.mx@SD" tvg-name="TLNovelas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlnovelasmexico-mx.png" group-title="Entretenimiento",TLNovelas
 https://streaming.onnethn.com/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-chno="218" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-name="Discovery Home & Health" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoveryhomehealthlatinamerica-mx.png" group-title="Entretenimiento",Discovery Home & Health
+#EXTINF:-1 tvg-chno="1211" tvg-id="StarChannelLatinAmerica.us@Panregional" tvg-name="Star Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/starchannellatinamerica-us.png" group-title="Entretenimiento",Star Channel
+http://45.186.106.207:8000/play/a01x/index.m3u8
+#EXTINF:-1 tvg-chno="1212" tvg-id="WarnerChannel.us@Colombia" tvg-name="Warner Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/warnerchannel-us.png" group-title="Entretenimiento",Warner Channel
+http://38.224.22.255:8000/play/a07b/index.m3u8
+#EXTINF:-1 tvg-chno="1213" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@Panregional" tvg-name="Discovery Home & Health" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoveryhomehealthlatinamerica-mx.png" group-title="Entretenimiento",Discovery Home & Health
 https://cablered.iptvperu.tv:1936/cablered/h&h_new/playlist.m3u8
-#EXTINF:-1 tvg-chno="220" tvg-id="MariaVision.mx@SD" tvg-name="María Visión" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mariavision-mx.png" group-title="Documentales",María Visión
-https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
-#EXTINF:-1 tvg-chno="221" tvg-id="Enlace.cr@SD" tvg-name="Enlace" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/enlace-cr.png" group-title="Documentales",Enlace
-https://livecdnusa.enlace.plus/enlace/master.m3u8
-#EXTINF:-1 tvg-chno="222" tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/history2latinamerica-us.png" group-title="Entretenimiento",History 2
-http://200.59.191.177:8000/play/a0kp/index.m3u8
-#EXTINF:-1 tvg-chno="223" tvg-id="ElGourmet.ar@South" tvg-name="El Gourmet" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elgourmet-ar.png" group-title="Entretenimiento",El Gourmet
-https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-#EXTINF:-1 tvg-chno="228" tvg-id="AELatinAmerica.us@Panregional" tvg-name="A&E" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aelatinamerica-us.png" group-title="Entretenimiento",A&E
-http://170.244.209.30:8000/play/a0gt/index.m3u8
-#EXTINF:-1 tvg-chno="230" tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/comedycentrallatinamerica-us.png" group-title="Entretenimiento",Comedy Central
+#EXTINF:-1 tvg-chno="1217" tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/comedycentrallatinamerica-us.png" group-title="Entretenimiento",Comedy Central
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
-#EXTINF:-1 tvg-chno="235" tvg-id="MultimediosMonterrey.mx@SD" tvg-name="Multimedios" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/multimediosmonterrey-mx.png" group-title="Entretenimiento",Multimedios
-https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
-#EXTINF:-1 tvg-chno="238" tvg-id="AMCSeriesLatinAmerica.us@Panregional" tvg-name="AMC Series" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/amcserieslatinamerica-us.png" group-title="Entretenimiento",AMC Series
-http://38.224.22.255:8000/play/a00a/index.m3u8
-#EXTINF:-1 tvg-chno="251" tvg-id="UniversalTVLatinAmerica.us@Mexico" tvg-name="Universal TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/universaltvlatinamerica-us.png" group-title="Entretenimiento",Universal TV
-https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
-#EXTINF:-1 tvg-chno="252" tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/252-7052c5e36ce3.png" group-title="Documentales",Animal Planet
-http://200.50.155.180:8010/play/animal/index.m3u8
-#EXTINF:-1 tvg-chno="253" tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/historylatinamerica-us.png" group-title="Documentales",History
-http://190.93.224.42/HISTORY/index.m3u8
-#EXTINF:-1 tvg-chno="254" tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-name="Investigation Discovery" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/investigationdiscoverylatinamerica-us.png" group-title="Entretenimiento",Investigation Discovery
-http://38.250.174.39:8199/play/a03f/index.m3u8
-#EXTINF:-1 tvg-chno="256" tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/lifetimelatinamerica-us.png" group-title="Documentales",Lifetime
-http://181.78.8.199:8000/play/a0cr/index.m3u8
-#EXTINF:-1 tvg-chno="257" tvg-id="TelemundoInternacional.us@Mexico" tvg-name="Telemundo Internacional" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telemundointernacional-us.png" group-title="Entretenimiento",Telemundo Internacional
-http://201.216.147.90:8729/play/a0c7
-#EXTINF:-1 tvg-chno="258" tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/221-a0d750e56b93.png" group-title="Entretenimiento",TNT Series
-http://190.61.42.218:9000/play/a022/index.m3u8
-#EXTINF:-1 tvg-chno="259" tvg-id="DiscoveryScienceLatinAmerica.us@SD" tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoverysciencelatinamerica-us.png" group-title="Documentales",Discovery Science
-http://177.234.218.66:8084/play/a09k/index.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-name="Discovery Turbo" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoveryturbolatinamerica-us.png" group-title="Documentales",Discovery Turbo
+#EXTINF:-1 tvg-chno="1218" tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/distritocomedia-mx.png" group-title="Entretenimiento",Distrito Comedia
+http://181.78.8.199:8000/play/a0g8/index.m3u8
+#EXTINF:-1 tvg-chno="1220" tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/fxlatinamerica-us.png" group-title="Entretenimiento",FX
+http://45.186.106.207:8000/play/a080/index.m3u8
+#EXTINF:-1 tvg-chno="1221" tvg-id="ELatinAmerica.us@Andes" tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elatinamerica-us.png" group-title="Entretenimiento",E!
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+#EXTINF:-1 tvg-chno="1222" tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-name="Discovery Turbo" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoveryturbolatinamerica-us.png" group-title="Documentales",Discovery Turbo
 https://streaming.onnethn.com/DISCOVERY_TURBO/playlist.m3u8
-#EXTINF:-1 tvg-chno="302" tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-name="Disney Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/disneychannellatinamerica-ar.png" group-title="Infantiles",Disney Channel
-http://45.166.93.156:9999/play/a0f3/index.m3u8
-#EXTINF:-1 tvg-chno="303" tvg-id="DiscoveryKidsLatinAmerica.us@Mexico" tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoverykidslatinamerica-us.png" group-title="Infantiles",Discovery Kids
+#EXTINF:-1 tvg-chno="1223" tvg-id="SonyChannelAndes.us@SD" tvg-name="Sony Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonychannelandes-us.png" group-title="Entretenimiento",Sony Channel
+http://45.186.106.207:8000/play/a01z/index.m3u8
+#EXTINF:-1 tvg-chno="1224" tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-name="Investigation Discovery" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/investigationdiscoverylatinamerica-us.png" group-title="Entretenimiento",Investigation Discovery
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-chno="1226" tvg-id="TelemundoInternacional.us@Mexico" tvg-name="Telemundo Internacional" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telemundointernacional-us.png" group-title="Entretenimiento",Telemundo Internacional
+http://201.216.147.90:8729/play/a0c7
+#EXTINF:-1 tvg-chno="1233" tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/221-a0d750e56b93.png" group-title="Entretenimiento",TNT Series
+http://190.61.42.218:9000/play/a022/index.m3u8
+#EXTINF:-1 tvg-chno="1235" tvg-id="AELatinAmerica.us@Panregional" tvg-name="A&E" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aelatinamerica-us.png" group-title="Entretenimiento",A&E
+http://170.244.209.30:8000/play/a0gt/index.m3u8
+#EXTINF:-1 tvg-chno="1236" tvg-id="MultimediosMonterrey.mx@SD" tvg-name="Multimedios" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/multimediosmonterrey-mx.png" group-title="Entretenimiento",Multimedios
+https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:-1 tvg-chno="1237" tvg-id="ElGourmet.ar@South" tvg-name="El Gourmet" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elgourmet-ar.png" group-title="Entretenimiento",El Gourmet
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+#EXTINF:-1 tvg-chno="1238" tvg-id="AMCSeriesLatinAmerica.us@Panregional" tvg-name="AMC Series" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/amcserieslatinamerica-us.png" group-title="Entretenimiento",AMC Series
+http://38.224.22.255:8000/play/a00a/index.m3u8
+#EXTINF:-1 tvg-chno="1240" tvg-id="AXNLatinAmerica.us@Andes" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/axnlatinamerica-us.png" group-title="Entretenimiento",AXN
+http://190.121.140.222:8081/AXN/index.m3u8
+#EXTINF:-1 tvg-chno="1242" tvg-id="UniversalTVLatinAmerica.us@Mexico" tvg-name="Universal TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/universaltvlatinamerica-us.png" group-title="Entretenimiento",Universal TV
+https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
+#EXTINF:-1 tvg-chno="1244" tvg-id="TLCLatinAmerica.us@Panregional" tvg-name="TLC" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tlclatinamerica-us.png" group-title="Entretenimiento",TLC
+https://streaming.onnethn.com/TLC/playlist.m3u8
+#EXTINF:-1 tvg-chno="1248" tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/lifetimelatinamerica-us.png" group-title="Documentales",Lifetime
+http://181.78.8.199:8000/play/a0cr/index.m3u8
+#EXTINF:-1 tvg-chno="1261" tvg-id="DiscoveryChannelLatinAmerica.us@Chile" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoverychannellatinamerica-us.png" group-title="Documentales",Discovery Channel
+http://45.235.37.226/discoveryhd/index.m3u8
+#EXTINF:-1 tvg-chno="1263" tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/historylatinamerica-us.png" group-title="Documentales",History
+http://190.93.224.42/HISTORY/index.m3u8
+#EXTINF:-1 tvg-chno="1264" tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/history2latinamerica-us.png" group-title="Entretenimiento",History 2
+http://200.59.191.177:8000/play/a0kp/index.m3u8
+#EXTINF:-1 tvg-chno="1265" tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nationalgeographiclatinamerica-us.png" group-title="Documentales",National Geographic
+http://190.93.224.42/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-chno="1268" tvg-id="DiscoveryScienceLatinAmerica.us@SD" tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoverysciencelatinamerica-us.png" group-title="Documentales",Discovery Science
+http://177.234.218.66:8084/play/a09k/index.m3u8
+#EXTINF:-1 tvg-chno="1269" tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/252-7052c5e36ce3.png" group-title="Documentales",Animal Planet
+http://200.50.155.180:8010/play/animal/index.m3u8
+#EXTINF:-1 tvg-chno="1279" tvg-id="MariaVision.mx@SD" tvg-name="María Visión" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mariavision-mx.png" group-title="Documentales",María Visión
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
+#EXTINF:-1 tvg-chno="1280" tvg-id="Enlace.cr@SD" tvg-name="Enlace" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/enlace-cr.png" group-title="Documentales",Enlace
+https://livecdnusa.enlace.plus/enlace/master.m3u8
+#EXTINF:-1 tvg-chno="1310" tvg-id="DiscoveryKidsLatinAmerica.us@Mexico" tvg-name="Discovery Kids" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/discoverykidslatinamerica-us.png" group-title="Infantiles",Discovery Kids
 http://38.134.250.110:8000/play/a003/index.m3u8
-#EXTINF:-1 tvg-chno="304" tvg-id="NickJrLatinAmerica.us@Panregional" tvg-name="Nick Jr." tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickjrlatinamerica-us.png" group-title="Infantiles",Nick Jr.
-https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-chno="307" tvg-id="NickelodeonLatinAmerica.us@North" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickelodeonlatinamerica-us.png" group-title="Infantiles",Nickelodeon
+#EXTINF:-1 tvg-chno="1312" tvg-id="NickelodeonLatinAmerica.us@North" tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickelodeonlatinamerica-us.png" group-title="Infantiles",Nickelodeon
 http://190.93.224.42/NICK/index.m3u8
-#EXTINF:-1 tvg-chno="315" tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cartoonnetworklatinamerica-us.png" group-title="Infantiles",Cartoon Network
+#EXTINF:-1 tvg-chno="1316" tvg-id="CartoonNetworkLatinAmerica.us@SouthPacific" tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cartoonnetworklatinamerica-us.png" group-title="Infantiles",Cartoon Network
 https://cablered.iptvperu.tv:1936/cablered/cartoonnetwork_new/playlist.m3u8
-#EXTINF:-1 tvg-chno="323" tvg-id="CartoonitoLatinAmerica.us@SD" tvg-name="Cartoonito" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cartoonitolatinamerica-us.png" group-title="Infantiles",Cartoonito
-https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
-#EXTINF:-1 tvg-chno="324" tvg-id="BabyTV.uk@LatinAmerica" tvg-name="BabyTV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/babytv-uk.png" group-title="Infantiles",BabyTV
-http://38.224.22.255:8000/play/a008/index.m3u8
-#EXTINF:-1 tvg-chno="327" tvg-id="SemillitasTV.us@SD" tvg-name="Semillitas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/semillitastv-us.png" group-title="Infantiles",Semillitas
+#EXTINF:-1 tvg-chno="1320" tvg-id="DisneyChannelLatinAmerica.ar@Mexico" tvg-name="Disney Channel" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/disneychannellatinamerica-ar.png" group-title="Infantiles",Disney Channel
+http://45.166.93.156:9999/play/a0f3/index.m3u8
+#EXTINF:-1 tvg-chno="1322" tvg-id="NickJrLatinAmerica.us@Panregional" tvg-name="Nick Jr." tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/nickjrlatinamerica-us.png" group-title="Infantiles",Nick Jr.
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-chno="1327" tvg-id="SemillitasTV.us@SD" tvg-name="Semillitas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/semillitastv-us.png" group-title="Infantiles",Semillitas
 http://168.196.127.137:6001/play/a04y/index.m3u8
-#EXTINF:-1 tvg-chno="331" tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/disneyjrlatinamerica-ar.png" group-title="Infantiles",Disney Junior
+#EXTINF:-1 tvg-chno="1329" tvg-id="DisneyJrLatinAmerica.ar@South" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/disneyjrlatinamerica-ar.png" group-title="Infantiles",Disney Junior
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1 tvg-chno="335" tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tooncast-us.png" group-title="Infantiles",Tooncast
+#EXTINF:-1 tvg-chno="1334" tvg-id="CartoonitoLatinAmerica.us@SD" tvg-name="Cartoonito" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cartoonitolatinamerica-us.png" group-title="Infantiles",Cartoonito
+https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
+#EXTINF:-1 tvg-chno="1335" tvg-id="Tooncast.us@Panregional" tvg-name="Tooncast" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tooncast-us.png" group-title="Infantiles",Tooncast
 https://cablered.iptvperu.tv:1936/Cablered/Tooncast/playlist.m3u8
-#EXTINF:-1 tvg-chno="402" tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-name="De Película" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/depeliculalatinamerica-mx.png" group-title="Películas",De Película
+#EXTINF:-1 tvg-chno="1337" tvg-id="BabyTV.uk@LatinAmerica" tvg-name="BabyTV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/babytv-uk.png" group-title="Infantiles",BabyTV
+http://38.224.22.255:8000/play/a008/index.m3u8
+#EXTINF:-1 tvg-chno="1410" tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-name="De Película" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/depeliculalatinamerica-mx.png" group-title="Películas",De Película
 http://138.121.15.230:8081/DEPELICULA/index.m3u8
-#EXTINF:-1 tvg-chno="404" tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/golden-mx.png" group-title="Películas",Golden
+#EXTINF:-1 tvg-chno="1412" tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/golden-mx.png" group-title="Películas",Golden
 http://190.121.140.222:8081/GOLDEN/index.m3u8
-#EXTINF:-1 tvg-chno="405" tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenedge-mx.png" group-title="Películas",Golden Edge
+#EXTINF:-1 tvg-chno="1414" tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenedge-mx.png" group-title="Películas",Golden Edge
 http://38.199.30.178:8000/play/a0i3/index.m3u8
-#EXTINF:-1 tvg-chno="415" tvg-id="TNTLatinAmerica.us@Center" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntlatinamerica-us.png" group-title="Películas",TNT
+#EXTINF:-1 tvg-chno="1419" tvg-id="TNTLatinAmerica.us@Center" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntlatinamerica-us.png" group-title="Películas",TNT
 http://45.171.64.30:6060/play/a03i/index.m3u8
-#EXTINF:-1 tvg-chno="416" tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinecanal-us.png" group-title="Películas",Cinecanal
+#EXTINF:-1 tvg-chno="1421" tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinecanal-us.png" group-title="Películas",Cinecanal
 http://138.121.15.230:8081/CINECANAL/index.m3u8
-#EXTINF:-1 tvg-chno="419" tvg-id="AMCLatinAmerica.us@SD" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/419-cdbd5044ea0d.png" group-title="Películas",AMC
+#EXTINF:-1 tvg-chno="1423" tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinemaxlatinamerica-us.png" group-title="Películas",Cinemax
+https://streaming.onnethn.com/CINEMAX/tracks-v1a2/mono.ts.m3u8
+#EXTINF:-1 tvg-chno="1425" tvg-id="AMCLatinAmerica.us@SD" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/419-cdbd5044ea0d.png" group-title="Películas",AMC
 https://streaming.onnethn.com/AMC/playlist.m3u8
-#EXTINF:-1 tvg-chno="420" tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/studiouniversallatinamerica-us.png" group-title="Películas",Studio Universal
+#EXTINF:-1 tvg-chno="1428" tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/studiouniversallatinamerica-us.png" group-title="Películas",Studio Universal
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
-#EXTINF:-1 tvg-chno="421" tvg-id="TCMLatinAmerica.us@Chile" tvg-name="TCM" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tcmlatinamerica-us.png" group-title="Películas",TCM
-https://streaming.onnethn.com/TCM_HD/playlist.m3u8
-#EXTINF:-1 tvg-chno="422" tvg-id="Space.ar@Panregional" tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/space-ar.png" group-title="Películas",Space
+#EXTINF:-1 tvg-chno="1429" tvg-id="Space.ar@Panregional" tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/space-ar.png" group-title="Películas",Space
 http://45.171.64.30:6060/play/a04n/index.m3u8
-#EXTINF:-1 tvg-chno="423" tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonymovieslatinamerica-us.png" group-title="Películas",Sony Movies
+#EXTINF:-1 tvg-chno="1430" tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonymovieslatinamerica-us.png" group-title="Películas",Sony Movies
 http://190.121.140.222:8081/SONY-MOVIES/index.m3u8
-#EXTINF:-1 tvg-chno="424" tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/multipremier-mx.png" group-title="Películas",MultiPremier
+#EXTINF:-1 tvg-chno="1431" tvg-id="MultiPremier.mx@SD" tvg-name="MultiPremier" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/multipremier-mx.png" group-title="Películas",MultiPremier
 http://168.196.127.137:6001/play/a08n/index.m3u8
-#EXTINF:-1 tvg-chno="427" tvg-id="FilmArts.ar@Panregional" tvg-name="Film&Arts" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/filmarts-ar.png" group-title="Películas",Film&Arts
+#EXTINF:-1 tvg-chno="1436" tvg-id="TCMLatinAmerica.us@Chile" tvg-name="TCM" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tcmlatinamerica-us.png" group-title="Películas",TCM
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:-1 tvg-chno="1437" tvg-id="FilmArts.ar@Panregional" tvg-name="Film&Arts" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/filmarts-ar.png" group-title="Películas",Film&Arts
 http://38.224.22.255:8000/play/a035/index.m3u8
-#EXTINF:-1 tvg-chno="450" tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbo2latinamerica-us.png" group-title="Películas",HBO 2
+#EXTINF:-1 tvg-chno="1470" tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbo2latinamerica-us.png" group-title="Películas",HBO 2
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 tvg-chno="453" tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbolatinamerica-us.png" group-title="Películas",HBO
+#EXTINF:-1 tvg-chno="1471" tvg-id="HBOLatinAmerica.us@SD" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbolatinamerica-us.png" group-title="Películas",HBO
 http://45.186.106.207:8000/play/a07m/index.m3u8
-#EXTINF:-1 tvg-chno="458" tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO Plus" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbopluslatinamerica-us.png" group-title="Películas",HBO Plus
+#EXTINF:-1 tvg-chno="1472" tvg-id="HBOPlusLatinAmerica.us@SD" tvg-name="HBO Plus" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbopluslatinamerica-us.png" group-title="Películas",HBO Plus
 http://45.186.106.207:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-chno="460" tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbofamilylatinamerica-us.png" group-title="Películas",HBO Family
+#EXTINF:-1 tvg-chno="1474" tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbofamilylatinamerica-us.png" group-title="Películas",HBO Family
 http://45.186.106.207:8000/play/a07p/index.m3u8
-#EXTINF:-1 tvg-chno="462" tvg-id="HBOSignatureLatinAmerica.us@SD" tvg-name="HBO Signature" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/462-a831b11183c6.png" group-title="Películas",HBO Signature
+#EXTINF:-1 tvg-chno="1475" tvg-id="HBOSignatureLatinAmerica.us@SD" tvg-name="HBO Signature" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/462-a831b11183c6.png" group-title="Películas",HBO Signature
 http://45.188.229.33:8000/play/a0x5/index.m3u8
-#EXTINF:-1 tvg-chno="472" tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="HBO Pop" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/472-b520bde2237d.png" group-title="Películas",HBO Pop
+#EXTINF:-1 tvg-chno="1477" tvg-id="HBOPopLatinAmerica.us@SD" tvg-name="HBO Pop" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/472-b520bde2237d.png" group-title="Películas",HBO Pop
 http://45.188.229.33:8000/play/a139/index.m3u8
-#EXTINF:-1 tvg-chno="476" tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/476-65f3d31b90a1.png" group-title="Películas",HBO Xtreme
+#EXTINF:-1 tvg-chno="1478" tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/476-65f3d31b90a1.png" group-title="Películas",HBO Xtreme
 http://181.78.61.202:8000/play/a02a
-#EXTINF:-1 tvg-chno="482" tvg-id="GoldenPremier2.mx@SD" tvg-name="Golden Premier 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenpremier2-mx.png" group-title="Películas",Golden Premier 2
+#EXTINF:-1 tvg-chno="1482" tvg-id="GoldenPremier2.mx@SD" tvg-name="Golden Premier 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenpremier2-mx.png" group-title="Películas",Golden Premier 2
 http://181.189.142.237:40000/play/a08r
-#EXTINF:-1 tvg-chno="501" tvg-id="SkySports16.mx@SD" tvg-name="SKY Sports LaLiga" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/skysports1-mx.png" group-title="Deportes",SKY Sports LaLiga
+#EXTINF:-1 tvg-chno="1501" tvg-id="SkySports16.mx@SD" tvg-name="SKY Sports LaLiga" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/skysports1-mx.png" group-title="Deportes",SKY Sports LaLiga
 http://45.5.118.152:8000/play/a08f/index.m3u8
-#EXTINF:-1 tvg-chno="531" tvg-id="TUDN.mx@SD" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tudn-mx.png" group-title="Deportes",TUDN
+#EXTINF:-1 tvg-chno="1547" tvg-id="TUDN.mx@SD" tvg-name="TUDN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tudn-mx.png" group-title="Deportes",TUDN
 http://186.33.3.130:5000/play/TUDN/index.m3u8
-#EXTINF:-1 tvg-chno="532" tvg-id="ESPNLatinAmerica.us@Mexico" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espnlatinamerica-us.png" group-title="Deportes",ESPN
+#EXTINF:-1 tvg-chno="1549" tvg-id="FOXElSalvador.sv@HD" tvg-name="FOX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/553-f82e6a1cdbb4.png" group-title="Deportes",FOX
+http://186.33.57.100:8000/play/a1t9/index.m3u8
+#EXTINF:-1 tvg-chno="1550" tvg-id="ESPNLatinAmerica.us@Mexico" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espnlatinamerica-us.png" group-title="Deportes",ESPN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager
 https://lilac29.pontiscloud.com/api/stream/CLI-1792597083798/espn_1/index.m3u8
-#EXTINF:-1 tvg-chno="533" tvg-id="ESPN2LatinAmerica.us@CentralAmerica" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn2latinamerica-us.png" group-title="Deportes",ESPN 2
+#EXTINF:-1 tvg-chno="1553" tvg-id="ESPN2LatinAmerica.us@CentralAmerica" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn2latinamerica-us.png" group-title="Deportes",ESPN 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager
 https://lilac19.pontiscloud.com/live/gt/ESPN2/index.m3u8
-#EXTINF:-1 tvg-chno="535" tvg-id="FOXElSalvador.sv@HD" tvg-name="FOX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/553-f82e6a1cdbb4.png" group-title="Deportes",FOX
-http://186.33.57.100:8000/play/a1t9/index.m3u8
-#EXTINF:-1 tvg-chno="562" tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn3latinamerica-us.png" group-title="Deportes",ESPN 3
+#EXTINF:-1 tvg-chno="1559" tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn3latinamerica-us.png" group-title="Deportes",ESPN 3
 http://38.250.174.39:8199/play/a01l/index.m3u8
-#EXTINF:-1 tvg-chno="563" tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn4latinamerica-us.png" group-title="Deportes",ESPN 4
+#EXTINF:-1 tvg-chno="1566" tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn4latinamerica-us.png" group-title="Deportes",ESPN 4
 http://38.250.174.39:8199/play/a03i/index.m3u8
-#EXTINF:-1 tvg-chno="564" tvg-id="ESPN5LatinAmerica.us@CentralAmerica" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn5latinamerica-us.png" group-title="Deportes",ESPN 5
+#EXTINF:-1 tvg-chno="1567" tvg-id="ESPN5LatinAmerica.us@CentralAmerica" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn5latinamerica-us.png" group-title="Deportes",ESPN 5
 http://181.78.49.113:9999/play/a07f/index.m3u8
-#EXTINF:-1 tvg-chno="565" tvg-id="ESPN6LatinAmerica.us@SD" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn6latinamerica-us.png" group-title="Deportes",ESPN 6
+#EXTINF:-1 tvg-chno="1568" tvg-id="ESPN6LatinAmerica.us@SD" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn6latinamerica-us.png" group-title="Deportes",ESPN 6
 http://38.250.174.39:8199/play/a01a/index.m3u8
-#EXTINF:-1 tvg-chno="572" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium Chile" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntsports-premium-cl.png" group-title="Deportes",TNT Sports Premium Chile
+#EXTINF:-1 tvg-chno="1572" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium Chile" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntsports-premium-cl.png" group-title="Deportes",TNT Sports Premium Chile
 http://181.78.79.131:8000/play/a0q9
-#EXTINF:-1 tvg-chno="626" tvg-id="CNNenEspanol.us@SD" tvg-name="CNN en Español" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cnnenespanol-us.png" group-title="Noticias",CNN en Español
+#EXTINF:-1 tvg-chno="1629" tvg-id="CNNenEspanol.us@SD" tvg-name="CNN en Español" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cnnenespanol-us.png" group-title="Noticias",CNN en Español
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="639" tvg-id="JusticiaTV.mx@SD" tvg-name="Canal Judicial" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/justiciatv-mx.png" group-title="Noticias",Canal Judicial
+#EXTINF:-1 tvg-chno="1639" tvg-id="JusticiaTV.mx@SD" tvg-name="Canal Judicial" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/justiciatv-mx.png" group-title="Noticias",Canal Judicial
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
-#EXTINF:-1 tvg-chno="701" tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mtvlatinamerica-us.png" group-title="Música",MTV
+#EXTINF:-1 tvg-chno="1710" tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/mtvlatinamerica-us.png" group-title="Música",MTV
 http://45.188.229.33:8000/play/a1ju/index.m3u8
-#EXTINF:-1 tvg-chno="704" tvg-id="TeleHit.mx@SD" tvg-name="Telehit" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telehit-mx.png" group-title="Música",Telehit
-http://186.148.196.100:8000/play/a01s
-#EXTINF:-1 tvg-chno="705" tvg-id="Bandamax.mx@SD" tvg-name="Bandamax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/bandamax-mx.png" group-title="Música",Bandamax
-https://streaming.onnethn.com/Bandamax/index.m3u8
-#EXTINF:-1 tvg-chno="712" tvg-id="StingrayiConcerts.ca@HD" tvg-name="Stingray Concerts" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/stingrayiconcerts-ca.png" group-title="Música",Stingray Concerts
+#EXTINF:-1 tvg-chno="1712" tvg-id="StingrayiConcerts.ca@HD" tvg-name="Stingray Concerts" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/stingrayiconcerts-ca.png" group-title="Música",Stingray Concerts
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
-#EXTINF:-1 tvg-chno="899" tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinemaxlatinamerica-us.png" group-title="Películas",Cinemax
-https://streaming.onnethn.com/CINEMAX/tracks-v1a2/mono.ts.m3u8
+#EXTINF:-1 tvg-chno="1717" tvg-id="TeleHit.mx@SD" tvg-name="Telehit" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telehit-mx.png" group-title="Música",Telehit
+http://186.148.196.100:8000/play/a01s
+#EXTINF:-1 tvg-chno="1720" tvg-id="Bandamax.mx@SD" tvg-name="Bandamax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/bandamax-mx.png" group-title="Música",Bandamax
+https://streaming.onnethn.com/Bandamax/index.m3u8

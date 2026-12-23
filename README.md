@@ -1,21 +1,16 @@
-# ONDA TV
+# BLUE TV · SKY HD
 
-Lista M3U de 90 canales para reproductores IPTV. VeTV y SKY comparten las señales y los logotipos. Cada lista está ordenada por su numeración.
+Lista de 90 canales con numeración de cuatro cifras basada en [SKY HD Black de México (2018)](https://tarifas.ift.org.mx/ift_visor/assets/ratefiles/1536951657396paquete-skyhdblack.pdf). El número identifica la posición en la guía. La resolución depende de la señal disponible.
 
-## Cargar en la TV
+Los canales que SKY HD ofrecía en SD llevan cuatro cifras en BLUE TV. Por ejemplo, Golden 412 pasa a 1412 y CNN en Español 629 pasa a 1629. Las posiciones sin equivalencia o con otro canal en el registro son adaptaciones de BLUE TV.
 
-En tu reproductor, abre **Añadir lista M3U por URL** y pega una de estas direcciones.
+## Cargar en tu TV
 
-**ONDA · VeTV México (marzo de 2014)**
+Abre **Añadir lista M3U por URL** y usa una de estas direcciones. Ambas contienen la misma parrilla para que puedas conservar tu suscripción actual.
 
-https://raw.githubusercontent.com/notzairdev/onda-tv/main/onda.m3u
+- https://raw.githubusercontent.com/notzairdev/onda-tv/main/sky.m3u
+- https://raw.githubusercontent.com/notzairdev/onda-tv/main/onda.m3u
 
-**ONDA · SKY Premium México (octubre de 2015)**
+Activa los números de la lista en tu reproductor. La disponibilidad de cada señal depende del origen y de la región.
 
-https://raw.githubusercontent.com/notzairdev/onda-tv/main/sky.m3u
-
-La numeración VeTV conserva los canales adicionales de ONDA. Si la app ofrece usar los números de la lista, activa esa opción. Los logotipos se cargan desde este repositorio.
-
-Cada entrada enlaza directamente a la señal del canal. Su disponibilidad depende del origen y de la región. El televisor puede reproducirlas con el decodificador ONDA y la computadora apagados.
-
-La selección parte del catálogo público de [iptv-org](https://github.com/iptv-org/iptv) y añade una retransmisión de la señal nacional de Azteca Uno (113). Los nombres y logotipos identifican a sus respectivos canales. [Fuentes de los logotipos](logos/FUENTES.md).
+[Catálogo de iptv-org](https://github.com/iptv-org/iptv) · [Fuentes de los logotipos](logos/FUENTES.md)
