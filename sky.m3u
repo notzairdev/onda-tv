@@ -3,7 +3,7 @@
 #EXTINF:-1 tvg-chno="1101" tvg-id="AztecaUno.mx@SD" tvg-name="Azteca Uno" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aztecauno-mx.png" group-title="Abiertos",Azteca Uno
 http://45.5.117.57:8200/play/a052/index.m3u8
 #EXTINF:-1 tvg-chno="1102" tvg-id="LasEstrellas.mx@SD" tvg-name="Las Estrellas" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/lasestrellas-mx.png" group-title="Abiertos",Las Estrellas
-https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+http://38.65.175.84:8000/play/a0o0/index.m3u8
 #EXTINF:-1 tvg-chno="1103" tvg-id="ImagenTV.mx@SD" tvg-name="Imagen TV" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/imagentv-mx.png" group-title="Abiertos",Imagen TV
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 #EXTINF:-1 tvg-chno="1105" tvg-id="Canal5.mx@XETTDT" tvg-name="Canal 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/canal5-mx.png" group-title="Abiertos",Canal 5
