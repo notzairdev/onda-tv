@@ -11,6 +11,8 @@ Abre **Añadir lista M3U por URL** y usa una de estas direcciones. Ambas contien
 - https://raw.githubusercontent.com/notzairdev/onda-tv/main/sky.m3u
 - https://raw.githubusercontent.com/notzairdev/onda-tv/main/onda.m3u
 
+La lista incluye la [guía XMLTV de BLUE TV](https://epg.bluetv.space/epg.xml.gz). Si el reproductor pide una dirección de EPG, usa ese enlace o la [versión sin comprimir](https://epg.bluetv.space/epg.xml).
+
 Activa los números de la lista en tu reproductor. La disponibilidad de cada señal depende del origen y de la región.
 
 [Catálogo de iptv-org](https://github.com/iptv-org/iptv) · [Fuentes de los logotipos](logos/FUENTES.md)
