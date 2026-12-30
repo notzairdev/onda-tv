@@ -52,8 +52,10 @@ http://177.234.218.66:8084/play/a09r/index.m3u8
 http://45.186.106.207:8000/play/a01z/index.m3u8
 #EXTINF:-1 tvg-chno="1224" tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-name="Investigation Discovery" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/investigationdiscoverylatinamerica-us.png" group-title="Entretenimiento",Investigation Discovery
 http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-chno="1225" tvg-id="UnivisionLatinAmerica.mx@SD" tvg-name="Univisión" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/univisionlatinamerica-mx.png" group-title="Entretenimiento",Univisión
+http://190.93.224.42/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-chno="1226" tvg-id="TelemundoInternacional.us@Mexico" tvg-name="Telemundo Internacional" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telemundointernacional-us.png" group-title="Entretenimiento",Telemundo Internacional
-http://201.216.147.90:8729/play/a0c7
+http://45.235.37.228/telemundosd/playlist.m3u8
 #EXTINF:-1 tvg-chno="1233" tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/221-a0d750e56b93.png" group-title="Entretenimiento",TNT Series
 http://190.61.42.218:9000/play/a022/index.m3u8
 #EXTINF:-1 tvg-chno="1235" tvg-id="AELatinAmerica.us@Panregional" tvg-name="A&E" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/aelatinamerica-us.png" group-title="Entretenimiento",A&E
@@ -110,10 +112,12 @@ https://cablered.iptvperu.tv:1936/Cablered/Tooncast/playlist.m3u8
 http://38.224.22.255:8000/play/a008/index.m3u8
 #EXTINF:-1 tvg-chno="1410" tvg-id="DePeliculaLatinAmerica.mx@SD" tvg-name="De Película" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/depeliculalatinamerica-mx.png" group-title="Películas",De Película
 http://138.121.15.230:8081/DEPELICULA/index.m3u8
+#EXTINF:-1 tvg-chno="1411" tvg-id="CineMexicano.mx@SD" tvg-name="Cine Mexicano" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinemexicano-mx.png" group-title="Películas",Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
 #EXTINF:-1 tvg-chno="1412" tvg-id="Golden.mx@Panregional" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/golden-mx.png" group-title="Películas",Golden
 http://190.121.140.222:8081/GOLDEN/index.m3u8
 #EXTINF:-1 tvg-chno="1414" tvg-id="GoldenEdge.mx@Panregional" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/goldenedge-mx.png" group-title="Películas",Golden Edge
-http://181.78.8.199:8000/play/a0ck/index.m3u8
+http://200.115.120.1:8000/play/ca037/index.m3u8
 #EXTINF:-1 tvg-chno="1419" tvg-id="TNTLatinAmerica.us@Center" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntlatinamerica-us.png" group-title="Películas",TNT
 http://45.171.64.30:6060/play/a03i/index.m3u8
 #EXTINF:-1 tvg-chno="1421" tvg-id="Cinecanal.us@Pacific" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cinecanal-us.png" group-title="Películas",Cinecanal
@@ -122,8 +126,8 @@ http://138.121.15.230:8081/CINECANAL/index.m3u8
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-chno="1425" tvg-id="AMCLatinAmerica.us@SD" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/419-cdbd5044ea0d.png" group-title="Películas",AMC
 https://streaming.onnethn.com/AMC/playlist.m3u8
-#EXTINF:-1 tvg-chno="1428" tvg-id="StudioUniversalLatinAmerica.us@Panregional" tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/studiouniversallatinamerica-us.png" group-title="Películas",Studio Universal
-http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
+#EXTINF:-1 tvg-chno="1428" tvg-id="StudioUniversalLatinAmerica.us@Mexico" tvg-name="Studio Universal México" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/studiouniversallatinamerica-us.png" group-title="Películas",Studio Universal México
+http://38.196.178.253:8093/play/a04k/index.m3u8
 #EXTINF:-1 tvg-chno="1429" tvg-id="Space.ar@Panregional" tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/space-ar.png" group-title="Películas",Space
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 tvg-chno="1430" tvg-id="SonyMoviesLatinAmerica.us@SD" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/sonymovieslatinamerica-us.png" group-title="Películas",Sony Movies

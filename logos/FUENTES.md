@@ -19,6 +19,7 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | Canal Once | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Canal_Once_logo_2025.png>) |
 | Cartoon Network | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Cartoon_Network_2010_logo.svg>) |
 | Cartoonito | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Cartoonito_-_Logo_2021.svg>) |
+| Cine Mexicano | [ i.imgur.com ](<https://i.imgur.com/qHtOVRO.png>) |
 | Cinecanal | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:CinecanalLA.png>) |
 | Cinemax | [ i.imgur.com ](<https://i.imgur.com/cZWoJWD.png>) |
 | CNN en Español | [ raw.githubusercontent.com ](<https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cnn-en-espanol-ar.png>) |
@@ -67,7 +68,7 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | Space | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:SpaceLogo.svg>) |
 | Star Channel | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Star_Channel_2020.svg>) |
 | Stingray Concerts | [ i.imgur.com ](<https://i.imgur.com/GKc7RFz.png>) |
-| Studio Universal | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:StudioUniversal2016.png>) |
+| Studio Universal México | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:StudioUniversal2016.png>) |
 | TCM | [ i.imgur.com ](<https://i.imgur.com/QpDkrmT.png>) |
 | TeleFórmula | [ i.imgur.com ](<https://i.imgur.com/y0a0xwY.png>) |
 | Telehit | [ i.imgur.com ](<https://i.imgur.com/NVxHxJn.png>) |
@@ -78,6 +79,7 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | Tooncast | [ i.imgur.com ](<https://i.imgur.com/3yXRbQy.png>) |
 | TUDN | [ i.imgur.com ](<https://i.imgur.com/oT5CAvd.png>) |
 | Universal TV | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Universal_TV_logo.svg>) |
+| Univisión | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Logo_Univision_2019.svg>) |
 | Warner Channel | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Warner_Channel_2026.svg>) |
 | TNT Series | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png>) |
 | Animal Planet | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png>) |
