@@ -41,7 +41,7 @@ https://cablered.iptvperu.tv:1936/cablered/h&h_new/playlist.m3u8
 #EXTINF:-1 tvg-chno="1217" tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/comedycentrallatinamerica-us.png" group-title="Entretenimiento",Comedy Central
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-chno="1218" tvg-id="DistritoComedia.mx@SD" tvg-name="Distrito Comedia" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/distritocomedia-mx.png" group-title="Entretenimiento",Distrito Comedia
-http://138.121.15.230:8081/DISTRITO-COMEDIA/index.m3u8
+http://38.19.108.112:8000/play/a044/index.m3u8
 #EXTINF:-1 tvg-chno="1220" tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/fxlatinamerica-us.png" group-title="Entretenimiento",FX
 http://45.186.106.207:8000/play/a080/index.m3u8
 #EXTINF:-1 tvg-chno="1221" tvg-id="ELatinAmerica.us@Colombia" tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/elatinamerica-us.png" group-title="Entretenimiento",E!
