@@ -5,6 +5,7 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | Canal | Fuente |
 | --- | --- |
 | A&E | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:A%26E_Network_logo.svg>) |
+| Adult Swim | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adult_Swim_2003_logo.svg) |
 | ADN Noticias | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:ADN_Noticias_%282025%29.svg>) |
 | AXN | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:AXN_logo_%282015%29.svg>) |
 | Azteca 7 | [ i.imgur.com ](<https://i.imgur.com/UtFXjIn.png>) |
@@ -20,6 +21,7 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | Cartoon Network | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Cartoon_Network_2010_logo.svg>) |
 | Cartoonito | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:Cartoonito_-_Logo_2021.svg>) |
 | Cine Mexicano | [ i.imgur.com ](<https://i.imgur.com/qHtOVRO.png>) |
+| Cine Premium | [Imgur](https://i.imgur.com/tC3jGd4.png) |
 | Cinecanal | [ commons.wikimedia.org ](<https://commons.wikimedia.org/wiki/File:CinecanalLA.png>) |
 | Cinemax | [ i.imgur.com ](<https://i.imgur.com/cZWoJWD.png>) |
 | CNN en Español | [ raw.githubusercontent.com ](<https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/cnn-en-espanol-ar.png>) |
@@ -87,6 +89,7 @@ Imágenes seleccionadas a partir de [iptv-org](https://github.com/iptv-org/datab
 | HBO Signature | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png>) |
 | HBO Pop | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png>) |
 | HBO Xtreme | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png>) |
+| FOX Central | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FOX_wordmark.svg) |
 | FOX | [thumb.wikimedia.org](<https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail>) |
 | TNT Sports Premium Chile | [Wikimedia Commons](<https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png>) |
 | Sony Channel | [upload.wikimedia.org](<https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png>) |
