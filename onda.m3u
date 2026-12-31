@@ -173,13 +173,13 @@ https://lilac29.pontiscloud.com/api/stream/CLI-1792597083798/espn_1/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36  WebAppManager
 https://lilac19.pontiscloud.com/live/gt/ESPN2/index.m3u8
 #EXTINF:-1 tvg-chno="1559" tvg-id="ESPN3LatinAmerica.us@South" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn3latinamerica-us.png" group-title="Deportes",ESPN 3
-http://38.250.174.39:8199/play/a01l/index.m3u8
+https://cablered.iptvperu.tv:1936/cablered/espn3_new/playlist.m3u8
 #EXTINF:-1 tvg-chno="1566" tvg-id="ESPN4LatinAmerica.us@South" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn4latinamerica-us.png" group-title="Deportes",ESPN 4
-http://38.250.174.39:8199/play/a03i/index.m3u8
+https://s2.bufaloweb.com/bufalo6/index.m3u8
 #EXTINF:-1 tvg-chno="1567" tvg-id="ESPN5LatinAmerica.us@CentralAmerica" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn5latinamerica-us.png" group-title="Deportes",ESPN 5
 http://181.78.49.113:9999/play/a07f/index.m3u8
 #EXTINF:-1 tvg-chno="1568" tvg-id="ESPN6LatinAmerica.us@SD" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/espn6latinamerica-us.png" group-title="Deportes",ESPN 6
-http://38.250.174.39:8199/play/a01a/index.m3u8
+https://s3.bufaloweb.com/bufalo8/index.m3u8
 #EXTINF:-1 tvg-chno="1572" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium Chile" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/tntsports-premium-cl.png" group-title="Deportes",TNT Sports Premium Chile
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-chno="1629" tvg-id="CNNenEspanol.us@SD" tvg-name="CNN en Español" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/cnnenespanol-us.png" group-title="Noticias",CNN en Español
