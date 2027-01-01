@@ -193,4 +193,4 @@ https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 #EXTINF:-1 tvg-chno="1717" tvg-id="TeleHit.mx@SD" tvg-name="Telehit" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/telehit-mx.png" group-title="Música",Telehit
 http://186.148.196.100:8000/play/a01s
 #EXTINF:-1 tvg-chno="1720" tvg-id="Bandamax.mx@SD" tvg-name="Bandamax" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/bandamax-mx.png" group-title="Música",Bandamax
-http://138.59.177.78:9999/play/a090/index.m3u8
+https://streaming.onnethn.com/Bandamax/tracks-v1a1/mono.ts.m3u8
